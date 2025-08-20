@@ -1,0 +1,18 @@
+@import url(./NewTodoItem.module.css);
+
+.form {
+    align-items: center;
+}
+
+.compeletedTitle {
+    text-decoration: line-through;
+}
+
+.checkboxLabel {
+    color: white;
+    word-break: break-all;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
